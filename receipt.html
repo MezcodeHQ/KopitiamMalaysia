@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Receipt | Kopitiam Malaysia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Kopitiam<span>Malaysia</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart (<span id="cart-count">0</span>)</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Order Receipt</h1>
+            <p>Thank you for your order!</p>
+        </div>
+    </section>
+
+    <section class="receipt-section py-5">
+        <div class="container">
+            <div class="receipt-container">
+                <div class="receipt-header">
+                    <div class="receipt-logo">
+                        <h2>Kopitiam<span>Malaysia</span></h2>
+                        <p>123, Jalan Sultan, Kuala Lumpur, Malaysia</p>
+                        <p>+60 3-1234 5678 | info@kopitiammalaysia.com</p>
+                    </div>
+                    <div class="receipt-info">
+                        <h3>Receipt</h3>
+                        <p>Order #: <span id="order-number"></span></p>
+                        <p>Date: <span id="order-date"></span></p>
+                        <p>Time: <span id="order-time"></span></p>
+                    </div>
+                </div>
+                
+                <div class="receipt-divider"></div>
+                
+                <div class="customer-info">
+                    <h3>Customer Information</h3>
+                    <p><strong>Name:</strong> <span id="customer-name"></span></p>
+                    <p><strong>Email:</strong> <span id="customer-email"></span></p>
+                    <p><strong>Phone:</strong> <span id="customer-phone"></span></p>
+                    <p><strong>Address:</strong> <span id="customer-address"></span></p>
+                </div>
+                
+                <div class="receipt-divider"></div>
+                
+                <div class="order-items">
+                    <h3>Order Items</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Qty</th>
+                                <th>Price</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody id="receipt-items">
+                            <!-- Receipt items will be dynamically added here -->
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="receipt-divider"></div>
+                
+                <div class="payment-info">
+                    <h3>Payment Information</h3>
+                    <p><strong>Payment Method:</strong> <span id="payment-method"></span></p>
+                    <div class="receipt-totals">
+                        <div class="receipt-row">
+                            <span>Subtotal:</span>
+                            <span id="receipt-subtotal">RM 0.00</span>
+                        </div>
+                        <div class="receipt-row">
+                            <span>Tax (6%):</span>
+                            <span id="receipt-tax">RM 0.00</span>
+                        </div>
+                        <div class="receipt-row">
+                            <span>Delivery:</span>
+                            <span id="receipt-delivery">RM 5.00</span>
+                        </div>
+                        <div class="receipt-row total">
+                            <span>Total:</span>
+                            <span id="receipt-total">RM 0.00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="receipt-divider"></div>
+                
+                <div class="receipt-footer">
+                    <p>Thank you for your order! Your delicious Malaysian coffee and food will be delivered soon.</p>
+                    <p>For any inquiries, please contact us at +60 3-1234 5678.</p>
+                    <div class="receipt-actions">
+                        <button id="print-receipt" class="btn"><i class="fas fa-print"></i> Print Receipt</button>
+                        <a href="index.html" class="btn"><i class="fas fa-home"></i> Back to Home</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Kopitiam<span>Malaysia</span></h2>
+                    <p>Authentic Malaysian Coffee Experience</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Kopitiam Malaysia. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

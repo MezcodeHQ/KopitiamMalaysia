@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Kopitiam Malaysia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Kopitiam<span>Malaysia</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart (<span id="cart-count">0</span>)</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Menu</h1>
+            <p>Discover our authentic Malaysian coffee and delicacies</p>
+        </div>
+    </section>
+
+    <section class="menu-section py-5">
+        <div class="container">
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="tea">Tea</button>
+                <button class="filter-btn" data-filter="food">Food</button>
+                <button class="filter-btn" data-filter="dessert">Dessert</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Coffee Items -->
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-img">
+                        <img src="https://images.pexels.com/photos/1252195/pexels-photo-1252195.jpeg" alt="Kopi O">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Kopi O</h3>
+                        <p>Traditional black Malaysian coffee with robust flavor</p>
+                        <div class="menu-footer">
+                            <span class="price">RM 8.00</span>
+                            <button class="add-to-cart" data-id="1" data-name="Kopi O" data-price="8.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-img">
+                        <img src="https://images.pexels.com/photos/4552976/pexels-photo-4552976.jpeg" alt="Kopi C">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Kopi C</h3>
+                        <p>Coffee with evaporated milk, creamy and smooth</p>
+                        <div class="menu-footer">
+                            <span class="price">RM 9.00</span>
+                            <button class="add-to-cart" data-id="2" data-name="Kopi C" data-price="9.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-img">
+                        <img src="https://images.pexels.com/photos/26951876/pexels-photo-26951876.jpeg" alt="Kopi Peng">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Kopi Peng</h3>
+                        <p>Iced Malaysian coffee with sweetened condensed milk</p>
+                        <div class="menu-footer">
+                            <span class="price">RM 10.00</span>
+                            <button class="add-to-cart" data-id="3" data-name="Kopi Peng" data-price="10.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tea Items -->
+                <div class="menu-item" data-category="tea">
+                    <div class="menu-img">
+                        <img src="https://delishglobe.com/wp-content/uploads/2025/04/Teh-Tarik--2048x1499.png" alt="Teh Tarik">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Teh Tarik</h3>
+                        <p>Malaysia's famous pulled tea with creamy texture</p>
+                        <div class="menu-footer">
+                            <span class="price">RM 7.00</span>
+                            <button class="add-to-cart" data-id="4" data-name="Teh Tarik" data-price="7.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="tea">
+                    <div class="menu-img">
+                        <img src="https://images.pexels.com/photos/905485/pexels-photo-905485.jpeg" alt="Teh O">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Teh O</h3>
+                        <p>Traditional black tea without milk</p>
+                        <div class="menu-footer">
+                            <span class="price">RM 6.00</span>
+                            <button class="add-to-cart" data-id="5" data-name="Teh O" data-price="6.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food Items -->
+                <div class="menu-item" data-category="food">
+                    <div class="menu-img">
+                        <img src="https://images.pexels.com/photos/11912788/pexels-photo-11912788.jpeg" alt="Nasi Lemak">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Nasi Lemak</h3>
+                        <p>Coconut milk rice with sambal, anchovies, and egg</p>
+                        <div class="menu-footer">
+                            <span class="price">RM 15.00</span>
+                            <button class="add-to-cart" data-id="6" data-name="Nasi Lemak" data-price="15.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="food">
+                    <div class="menu-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ft_0YnyRZ9YX4FpQurJclmqs5sKPJIZLgQ&s" alt="Roti Canai">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Roti Canai</h3>
+                        <p>Flaky flatbread served with dhal curry</p>
+                        <div class="menu-footer">
+                            <span class="price">RM 5.00</span>
+                            <button class="add-to-cart" data-id="7" data-name="Roti Canai" data-price="5.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dessert Items -->
+                <div class="menu-item" data-category="dessert">
+                    <div class="menu-img">
+                        <img src="https://cdn.store-assets.com/s/360437/i/32561625.jpg?width=1024" alt="Kuih">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Assorted Kuih</h3>
+                        <p>Traditional Malaysian bite-sized desserts</p>
+                        <div class="menu-footer">
+                            <span class="price">RM 12.00</span>
+                            <button class="add-to-cart" data-id="8" data-name="Assorted Kuih" data-price="12.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="dessert">
+                    <div class="menu-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe5LQYoAWLePSIZj89vz4WdQT5Ff04uHDYcA&s" alt="Cendol">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Cendol</h3>
+                        <p>Shaved ice with coconut milk, palm sugar, and green jelly</p>
+                        <div class="menu-footer">
+                            <span class="price">RM 10.00</span>
+                            <button class="add-to-cart" data-id="9" data-name="Cendol" data-price="10.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Kopitiam<span>Malaysia</span></h2>
+                    <p>Authentic Malaysian Coffee Experience</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Kopitiam Malaysia. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
